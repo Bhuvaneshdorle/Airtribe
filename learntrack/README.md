@@ -35,5 +35,3 @@ classDiagram
     EnrollmentService ..> IdGenerator
     Main ..> EntityNotFoundException : catches
 ```
-
-[Setup instructions](docs/Setup_Instructions.md) · [JVM basics](docs/JVM_Basics.md) · [Design notes](docs/Design_Notes.md)
